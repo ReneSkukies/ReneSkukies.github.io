@@ -1,0 +1,30 @@
+---
+title: "Things I wish I knew before starting a PhD"
+categories: [Meta-Science]
+date: 2026-12-06
+draft: true
+---
+
+I keep forgetting that being a first generation academic continuously puts me in a disadvantaged position. Over the years I had to learn _a lot_ of lessons about the unwritten rules of academia, often through mis-stepping and trial-and-error approaches. I thought I'd list some of the things I have learned, so other first gen academics have an idea of what to look out for. This will probably be an ongoing effort, and I will keep updating the list, so I encourage you to come back from time to time ;)
+
+Note: I will list these points in no particular order and be aware that this is my personal experience, and survivorship bias is a thing. 
+
+- **Conferences are for networking more than anything**
+	The first times I went to conferences I still tried to take in every bit of research that interested me. Naturally I got completely overwhelmed, and today I could not pinpoint a single idea I gained from my first conference. But *I am* still in contact with people I have met during my first conference. 
+- **Great names have little time**
+	If you consider joining a lab with a very well known PI, chances are you won't see much of them. Because usually (there might be exceptions to this) with great fame comes a busy schedule. 
+- **You don't go to famous Universities for the education**
+	Yes, many of the great Universities have great courses, but you can find those elsewhere too. However, what you will get from attending such an institution will be the opportunity to make connections with some of the greatest minds; use this.
+- **Beware the bureaucracy**
+	Universities can be a bureaucratic nightmare. If you'd asked me before my PhD I would not have dreamed of how much time I have to spend on filling out forms and having to hunt down the information I need to get something or other approved. 
+- **Supervisor, Location, Project**
+	If you consider starting a PhD (though I suspect the same holds true for a postdoc) keep these three things in mind: Supervisor, location, project. They will make or break your experience. Usually, if you have two out of three you will be fine (e.g., you can have an amazing supervisor and a great project in a subpar location). The exception is a truly bad supervisor; depending on your country you will be so dependent on your supervisor that a bad relationship with them will mean a hell of an experience for you. 
+- **Be a research assistant during your studies**
+	In a streak of luck I got to be a research assistant during my master's (though at that point I would have taken any job). The experience I got from that really kickstarted my PhD studies; the insights and opportunities you can get from being an RA should not be underestimated.
+- **Politics, politics, politics**
+	Someone once told me "If you want to play politics, but don't want to be a politician, stay in science". I am only starting my scientific journey, but I can already see the truth in that...
+- **You will likely have to teach**
+	It might not be in your contract, nobody might tell you before you start, but you will likely have to teach. Teaching duties get switched around a lot of the times, and often it doesn't matter what is in your contract or not. Try to enjoy it, imho it is one of the most fun activities working at university, but also one of the most time consuming.
+
+---
+Thanks to Judith Schepers for some fruitful discussions on the topic. If you have any suggestions that you feel are missing, don't hesitate to write me a mail. 
