@@ -2,7 +2,7 @@ project:
   pre-render: scripts/fetch-publications.ts
   render:
     - "*.qmd"
-    - "!blog/"  # blog hidden for now; remove this line and re-add the sidebar entry to re-enable
+    #- "!blog/"  # blog hidden for now; remove this line and re-add the sidebar entry to re-enable
   type: website
   output-dir: _site
   resources:
@@ -28,14 +28,14 @@ website:
       - icon: mortarboard
         href: https://scholar.google.com/citations?user=Pfm0Ix8AAAAJ&hl=en
         text: Google Scholar
-      #- icon: rss
-      #  href: index.xml
-      #  text: RSS
+      - icon: rss
+        href: index.xml
+        text: RSS
     contents:
       - text: Home
         href: index.qmd
-      #- text: Blog
-      #  href: blog/index.qmd
+      - text: Blog
+        href: blog/index.qmd
       - text: Teaching Resources
         href: teaching/index.qmd
       - text: About Me
