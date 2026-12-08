@@ -30,6 +30,43 @@
     ]
   },
   {
+    "objectID": "blog/posts/first-gen-academic/index.html",
+    "href": "blog/posts/first-gen-academic/index.html",
+    "title": "Things I wish I knew before starting a PhD",
+    "section": "",
+    "text": "I keep forgetting that being a first generation academic continuously puts me in a disadvantaged position. Over the years I’ve had to learn a lot of lessons about the unwritten rules of academia, often through mis-stepping and trial-and-error. I thought I’d list some of the things I have learned, so other first gen academics have an idea of what to look out for. This will probably be an ongoing effort, and I will keep updating the list, so I encourage you to come back from time to time ;)\nNote: I will list these points in no particular order and be aware that this is my personal experience, and survivorship bias is a thing.\n\nConferences are for networking more than anything: The first times I went to a conference I still tried to take in every bit of research that interested me. Naturally I got completely overwhelmed, and today I would not be able to pinpoint a single idea I gained from my first conference. But I am still in contact with people I met during my first conference.\nGreat names have little time: If you consider joining a lab with a very well known PI, chances are you won’t see much of them. Because usually (there might be exceptions to this) with great fame comes a busy schedule.\nYou don’t go to famous Universities for the education: Yes, many of the great Universities have great courses, but you can find those elsewhere too. However, what you will get from attending such an institution will be the opportunity to make connections with some of the greatest minds; use this.\nBeware the bureaucracy: Universities can be a bureaucratic nightmare. If you’d asked me before my PhD I would not have dreamed of how much time I have to spend on filling out forms and having to hunt down the information I need to get something or other approved.\nSupervisor, Location, Project*: If you consider starting a PhD (though I suspect the same holds true for a postdoc) keep these three things in mind: Supervisor, location, project. They will make or break your experience. Usually, if you have two out of three you will be fine (e.g., you can have an amazing supervisor and a great project in a subpar location). The exception is a truly awful or neglecting supervisor; depending on your country you will be so dependent on your supervisor that a bad relationship with them will mean a hell of an experience for you.\n*Community: By now I would add one more aspect to keep in mind before starting your PhD, especially if you move to a new place for it: Community. During my PhD I was in the unfortunate situation that our group was the only cognition and/or neuroscience lab of the entire university. That meant I had no one to talk to about my research outside our group, no stimulating research seminars, and fewer people to plan to go to a conference together. Ideally, a big community of your field will give you intellectual support and stimulation when you need it, but also potential friends to bond with.\nBe a research assistant during your studies: In a streak of luck I got to be a research assistant during my master’s. The experience I got from that really kickstarted my PhD studies; the insights and opportunities you can get from being an RA should not be underestimated.\nPolitics, politics, politics: Someone once told me “If you want to play politics, but don’t want to be a politician, stay in science”. I am only starting my scientific journey, but I can already see the truth in that…\nYou will likely have to teach: It might not be in your contract, nobody might tell you before you start, but you will likely have to teach. Teaching duties get switched around a lot of the times, and often it doesn’t matter what is in your contract or not. Try to enjoy it, imho it is one of the most fun activities working at a university (but also one of the most time-consuming).\n\n← Back to posts\n\nThanks to Judith Schepers for some fruitful discussions on the topic. If you have any suggestions that you feel are missing, don’t hesitate to write me a mail. No AI has been used in the making of this post. Thumbnail CC-0."
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Here you can find the various entries of my blog. The blog is roughly divided in two sections: “Science” and “Meta- or Non-Science”\n\n“Science” includes topics which interest me during my research.\n“Meta-Science” includes everything I think important around life in academia.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThings I wish I knew before starting a PhD\n\n\n\nMeta-Science\n\n\n\n\n\n\n\n\n\n\n\nDec 8, 2026\n\n\nRené Skukies\n\n\n\n\n\n\n\n\n\n\n\n\nCare Work in Academia\n\n\n\nMeta-Science\n\n\n\n\n\n\n\n\n\n\n\nMar 23, 2023\n\n\nRené Skukies\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Blog"
+    ]
+  },
+  {
+    "objectID": "AboutMe/index.html",
+    "href": "AboutMe/index.html",
+    "title": "This is Me!",
+    "section": "",
+    "text": "(c) SimTech/Max Kovalenko\nHey,\nmy name is René Skukies. Currently, I am a PhD Student in the Computational Cognitive Science group. We are situated at the University of Stuttgart and part of the SimTech Institute. My CV (as of 01.2026) can be found here.\nI am interested in, and working on the development and validation of new neuroscientific methods, specifically for signal analysis of M/EEG recordings. The main focus of my PhD is to investigate the uses and further developments of the regression-ERP approach. I am additionally interested in (multimodal) perception, awareness and consciousness.\nLastly, if I’m not doing science I enjoy hiking, climbing, bee keeping and generally being out in nature. To get an idea of how that looks (and partly to make me look more human than just a wall of text) here are some pictures of me in the wild",
+    "crumbs": [
+      "About Me"
+    ]
+  },
+  {
+    "objectID": "AboutMe/index.html#contact-me-find-me-elsewhere",
+    "href": "AboutMe/index.html#contact-me-find-me-elsewhere",
+    "title": "This is Me!",
+    "section": "Contact Me/ Find Me Elsewhere",
+    "text": "Contact Me/ Find Me Elsewhere\nMail: science@reneskukies.de\nBlueSky: @theneurocookies.bsky.social\nGitHub: René Skukies\nORCID: 0000-0002-4124-4584\nGoogle Scholar: René Skukies\n\n\nEducation\n\nNov.2020 - April.2026: Dr. rer. nat./ PhD Computational Cognitive Science; University of Stuttgart - Centre for Simulation Science\n2018 - 2020: M.Phil. Cognitive Neuroscience; University of Oslo\nThesis: ‘Validation of measures of consciousness using Propofol anaesthesia’\n\n2014 - 2017: B.Sc. Psychology; Innsbruck University\nThesis: ‘Leader-Member-Exchange and Right-Wing-Authoritarianism: A political concept in an organisational setting’\n\n\n\nPublications\n\n\n\nSkukies, R., & Ehinger, B. V. (2026). UnfoldBIDS.jl: Streamlining regression ERP Analysis of BIDS-Compliant EEG Data in Julia [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/p4cu7_v1\n\n\nBajwa, I. J., Nilsen, A. S., Skukies, R., Aamodt, A., Ernst, G., Storm, J. F., & Juel, B. E. (2025). A repeated awakening study exploring the capacity of complexity measures to capture dreaming during propofol sedation. Scientific Reports, 15(1), Article 32746. https://doi.org/10.1038/s41598-025-12695-z\n\n\nSkukies, R., Schepers, J., & Ehinger, B. (2025). Brain responses vary in duration-modeling strategies and challenges. Imaging Neuroscience, 3, Article IMAG.a.1003. https://doi.org/10.1162/IMAG.a.1003\n\n\nMikheev, V., Skukies, R., & Ehinger, B. V. (2024). The art of brainwaves: A survey on event-related potential visualization practices. Aperture Neuro, 4. https://doi.org/10.52294/001c.116386\n\n\nSkukies, R., & Ehinger, B. V. (2023). The effect of estimation time window length on overlap correction in EEG data [Preprint]. bioRxiv. https://doi.org/10.1101/2023.06.05.543689\n\n\nSkukies, R., & Ehinger, B. (2021). Modelling event duration and overlap during EEG analysis. Journal of Vision, 21(9), 2037. https://doi.org/10.1167/jov.21.9.2037\n\n\nSkukies, R. (2020). Validation of measures of consciousness using propofol anesthesia [Master’s thesis, University of Oslo]. https://hdl.handle.net/10852/79300\n\n\nFull list on ORCID.",
+    "crumbs": [
+      "About Me"
+    ]
+  },
+  {
     "objectID": "Impressum/index.html",
     "href": "Impressum/index.html",
     "title": "Impressum",
@@ -72,24 +109,18 @@
     "text": "Bildrechte\nIcon8, https://icons8.com/icon/119357/cookie\nMax Kovalenko, https://www.maxkovalenko.com/\nImpressum vom Impressum Generator der Kanzlei Hasselbach, Frankfurt"
   },
   {
-    "objectID": "AboutMe/index.html",
-    "href": "AboutMe/index.html",
-    "title": "This is Me!",
+    "objectID": "blog/posts/care-work-in-academia/index.html",
+    "href": "blog/posts/care-work-in-academia/index.html",
+    "title": "Care Work in Academia",
     "section": "",
-    "text": "(c) SimTech/Max Kovalenko\nHey,\nmy name is René Skukies. Currently, I am a PhD Student in the Computational Cognitive Science group. We are situated at the University of Stuttgart and part of the SimTech Institute. My CV (as of 01.2026) can be found here.\nI am interested in, and working on the development and validation of new neuroscientific methods, specifically for signal analysis of M/EEG recordings. The main focus of my PhD is to investigate the uses and further developments of the regression-ERP approach. I am additionally interested in (multimodal) perception, awareness and consciousness.\nLastly, if I’m not doing science I enjoy hiking, climbing, bee keeping and generally being out in nature. To get an idea of how that looks (and partly to make me look more human than just a wall of text) here are some pictures of me in the wild",
-    "crumbs": [
-      "About Me"
-    ]
+    "text": "Quite recently I became aware that the concept of care-work(CW) is not really known in my academic environment. Yet, while CW is often forgotten or not known we all benefit from it."
   },
   {
-    "objectID": "AboutMe/index.html#contact-me-find-me-elsewhere",
-    "href": "AboutMe/index.html#contact-me-find-me-elsewhere",
-    "title": "This is Me!",
-    "section": "Contact Me/ Find Me Elsewhere",
-    "text": "Contact Me/ Find Me Elsewhere\nMail: science@reneskukies.de\nBlueSky: @theneurocookies.bsky.social\nGitHub: René Skukies\nORCID: 0000-0002-4124-4584\nGoogle Scholar: René Skukies\n\n\nEducation\n\nNov.2020 - April.2026: Dr. rer. nat./ PhD Computational Cognitive Science; University of Stuttgart - Centre for Simulation Science\n2018 - 2020: M.Phil. Cognitive Neuroscience; University of Oslo\nThesis: ‘Validation of measures of consciousness using Propofol anaesthesia’\n\n2014 - 2017: B.Sc. Psychology; Innsbruck University\nThesis: ‘Leader-Member-Exchange and Right-Wing-Authoritarianism: A political concept in an organisational setting’\n\n\n\nPublications\n\n\n\nSkukies, R., & Ehinger, B. V. (2026). UnfoldBIDS.jl: Streamlining regression ERP Analysis of BIDS-Compliant EEG Data in Julia [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/p4cu7_v1\n\n\nBajwa, I. J., Nilsen, A. S., Skukies, R., Aamodt, A., Ernst, G., Storm, J. F., & Juel, B. E. (2025). A repeated awakening study exploring the capacity of complexity measures to capture dreaming during propofol sedation. Scientific Reports, 15(1), Article 32746. https://doi.org/10.1038/s41598-025-12695-z\n\n\nSkukies, R., Schepers, J., & Ehinger, B. (2025). Brain responses vary in duration-modeling strategies and challenges. Imaging Neuroscience, 3, Article IMAG.a.1003. https://doi.org/10.1162/IMAG.a.1003\n\n\nMikheev, V., Skukies, R., & Ehinger, B. V. (2024). The art of brainwaves: A survey on event-related potential visualization practices. Aperture Neuro, 4. https://doi.org/10.52294/001c.116386\n\n\nSkukies, R., & Ehinger, B. V. (2023). The effect of estimation time window length on overlap correction in EEG data [Preprint]. bioRxiv. https://doi.org/10.1101/2023.06.05.543689\n\n\nSkukies, R., & Ehinger, B. (2021). Modelling event duration and overlap during EEG analysis. Journal of Vision, 21(9), 2037. https://doi.org/10.1167/jov.21.9.2037\n\n\nSkukies, R. (2020). Validation of measures of consciousness using propofol anesthesia [Master’s thesis, University of Oslo]. https://hdl.handle.net/10852/79300\n\n\nFull list on ORCID.",
-    "crumbs": [
-      "About Me"
-    ]
+    "objectID": "blog/posts/care-work-in-academia/index.html#what-is-care-work",
+    "href": "blog/posts/care-work-in-academia/index.html#what-is-care-work",
+    "title": "Care Work in Academia",
+    "section": "What is Care-Work?",
+    "text": "What is Care-Work?\nEuropean institute for gender equality defines CW as the “Work of looking after the physical, psychological, emotional and developmental needs of one or more other people.”.\n\nalso known as invisible work\nfrom sociology\n“Work of looking after the physical, psychological, emotional and developmental needs of one or more other people.”European institute for gender equality\n“Care work is work which you’ll only notice once it’s not done anymore.” Emilia Roig\noften not seen as “real” work"
   },
   {
     "objectID": "index.html",
