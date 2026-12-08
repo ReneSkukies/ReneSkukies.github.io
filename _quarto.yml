@@ -13,7 +13,7 @@ website:
   site-url: "https://reneskukies.de"
   description: "René Skukies - personal website"
   favicon: assets/cookie.png
-  draft-mode: visible
+  draft-mode: gone
   sidebar:
     style: docked
     search: false
