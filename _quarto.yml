@@ -54,5 +54,8 @@ format:
       dark: [cosmo, styles-dark.scss, styles.scss]
     toc: false
     lang: en
+    include-in-header:
+      - text: |
+          <script src="https://cdn.counter.dev/script.js" data-id="479c7c0f-8e9b-4bf3-bbb3-cb8760c74855" data-utcoffset="1"></script>
 
 author: "René Skukies"
