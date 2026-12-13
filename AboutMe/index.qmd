@@ -50,7 +50,7 @@ Google Scholar: [René Skukies](https://scholar.google.com/citations?user=Pfm0Ix
 *Thesis: 'Leader-Member-Exchange and Right-Wing-Authoritarianism: A political concept in an organisational setting'*
 </details>
 
-<details class="fold">
+<details class="fold" open>
 <summary>Publications</summary>
 
 ::: {#refs}

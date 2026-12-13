@@ -14,6 +14,9 @@ website:
   description: "René Skukies - personal website"
   favicon: assets/cookie.png
   draft-mode: gone
+  image: assets/Portrait2_small.jpg
+  open-graph: true
+  twitter-card: true
   sidebar:
     style: docked
     search: false
@@ -29,7 +32,7 @@ website:
         href: https://scholar.google.com/citations?user=Pfm0Ix8AAAAJ&hl=en
         text: Google Scholar
       - icon: rss
-        href: index.xml
+        href: blog/index.xml
         text: RSS
     contents:
       - text: Home

@@ -142,6 +142,44 @@
     "page": "2037"
   },
   {
+    "type": "article",
+    "id": "10.18419/OPUS-18576",
+    "categories": [
+      "004"
+    ],
+    "language": "en",
+    "author": [
+      {
+        "family": "Skukies",
+        "given": "René"
+      }
+    ],
+    "contributor": [
+      {
+        "literal": "Universität Stuttgart"
+      },
+      {
+        "literal": "Universität Stuttgart"
+      },
+      {
+        "literal": "Ehinger, Benedikt (Jun.-Prof. Dr.)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "The regression-based event-related potential (rERP) framework offers a powerful alternative to classical ERP averaging, enabling the modeling of overlapping neural responses and single trial variability from (non-)linear effects. Despite its theoretical maturity, the practical adoption of rERP methods remains limited by a lack of clear guidelines for model specification, insufficient validation under realistic data conditions, and barriers to accessibility. This thesis addresses these challenges by utilizing rigorous simulation studies to advance the reliability, transparency, and democratization of rERP analysis. Using systematic simulations and the Unfold.jl toolbox, we evaluate the performance of rERP models across a wide range of experimental and data conditions. We demonstrate that model success critically depends on key factors and that failure to respect these can lead to non-identifiable solutions or biased estimates. Further, we extend the framework by combining regression based ERP modeling with Residue Iteration Decomposition (RIDE), addressing the challenge of variable component latencies within the regression ERP framework. And lastly we additionally present our continued work to sustainable, open and reproducible research software.",
+    "DOI": "10.18419/OPUS-18576",
+    "publisher": "Universität Stuttgart",
+    "title": "Bridging theory and practice: validation and extension of regression-based ERP analysis in cognitive neuroscience",
+    "URL": "https://elib.uni-stuttgart.de/handle/11682/18595",
+    "copyright": "info:eu-repo/semantics/openAccess"
+  },
+  {
     "id": "10.31234/osf.io/p4cu7_v1",
     "DOI": "10.31234/osf.io/p4cu7_v1",
     "URL": "https://doi.org/10.31234/osf.io/p4cu7_v1",

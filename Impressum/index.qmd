@@ -45,7 +45,13 @@ Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten d
 
 #### Hosting
 
-Diese Website wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf der Seiten verarbeitet der Hoster technisch notwendige Verbindungsdaten, insbesondere Ihre IP-Adresse, in Server-Logfiles. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website). Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub: <https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement>. Diese Website selbst setzt keine Cookies und bindet keine Tracking- oder Analysedienste sowie keine externen Schriftarten ein.
+Diese Website wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf der Seiten verarbeitet der Hoster technisch notwendige Verbindungsdaten, insbesondere Ihre IP-Adresse, in Server-Logfiles. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website). Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub: <https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement>. Diese Website setzt keine Cookies und bindet keine externen Schriftarten ein.
+
+#### Reichweitenmessung mit counter.dev
+
+Zur Erstellung anonymer Besuchsstatistiken verwendet diese Website den Dienst counter.dev (<https://counter.dev>). Beim Aufruf einer Seite lädt Ihr Browser dazu ein Skript von counter.dev und übermittelt folgende Daten an die Server von counter.dev: die aufgerufene Seite (Pfad), die verweisende Seite (Referrer) und die Bildschirmauflösung. Dabei werden technisch bedingt auch Ihre IP-Adresse sowie die Angaben Ihres Browsers (User-Agent, z. B. Browser, Betriebssystem, Gerätetyp) an counter.dev übertragen. Nach Angaben des Anbieters werden keine Cookies gesetzt, keine IP-Adressen protokolliert und kein Fingerprinting betrieben; die Daten werden ausschließlich zu aggregierten Statistiken (z. B. eindeutige Besucher pro Tag) zusammengefasst. Um wiederholte Zählungen innerhalb einer Sitzung zu vermeiden, speichert das Skript einen Eintrag („_swa“) im Sitzungsspeicher (sessionStorage) Ihres Browsers, der beim Schließen des Browserfensters gelöscht wird.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer anonymen Auswertung der Nutzung dieser Website). Sie können der Erfassung widersprechen, indem Sie in Ihrem Browser JavaScript für diese Website deaktivieren oder einen Inhalts- bzw. Trackingblocker verwenden.
 
 ## Bildrechte
 
