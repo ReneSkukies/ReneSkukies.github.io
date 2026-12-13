@@ -29,8 +29,6 @@ Note: I will list these points in no particular order and be aware that this is 
 - **You will likely have to teach:**
 	It might not be in your contract, nobody might tell you before you start, but you will likely have to teach. Teaching duties get switched around a lot of the times, and often it doesn't matter what is in your contract or not. Try to enjoy it, imho it is one of the most fun activities working at a university (but also one of the most time-consuming).
 
-[← Back to posts](/blog/index.qmd){.btn .btn-outline-primary}
-
 ::: {.post-footer}
 Thanks to Judith Schepers for some fruitful discussions on the topic. If you have any suggestions that you feel are missing, don't hesitate to [write me a mail](mailto:blog@reneskukies.de). No AI has been used in the making of this post. Thumbnail CC-0.
 :::

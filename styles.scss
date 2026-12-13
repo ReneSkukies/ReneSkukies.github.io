@@ -92,6 +92,16 @@ details.fold {
   }
 }
 
+// CV page: embedded PDF fills most of the viewport
+.cv-embed {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  margin-top: 1rem;
+  border: 1px solid $fold-border;
+  border-radius: 6px;
+}
+
 // Footer for blogposts
 .post-footer {
   margin-top: 3rem;

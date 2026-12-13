@@ -1,0 +1,13 @@
+---
+title: "Curriculum Vitae"
+description: "Academic CV of René Skukies"
+---
+
+My academic CV (as of 12.2026). [Download the PDF](../assets/2026-12-Academic-CV.pdf){.btn .btn-outline-primary .btn-sm download="René-Skukies-CV.pdf"}
+
+```{=html}
+<object class="cv-embed" data="../assets/2026-12-Academic-CV.pdf" type="application/pdf" aria-label="CV of René Skukies (PDF)">
+  <p>Your browser cannot display the PDF here.
+  <a href="../assets/2026-12-Academic-CV.pdf">Open the CV as a PDF</a> instead.</p>
+</object>
+```

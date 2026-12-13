@@ -1,0 +1,16 @@
+# Applies to every post (but not the blog listing page itself).
+# Quarto inserts include-after-body below the page footer, so the small script
+# moves the button to the end of the post content (main#quarto-document-content).
+include-after-body:
+  - text: |
+      <p class="back-to-posts"><a href="/blog/" class="btn btn-outline-primary">← Back to posts</a></p>
+      <script>
+        (function () {
+          var btn = document.querySelector(".back-to-posts");
+          var main = document.querySelector("main.content");
+          if (!btn || !main) return;
+          var footer = main.querySelector(".post-footer");
+          if (footer) main.insertBefore(btn, footer);
+          else main.appendChild(btn);
+        })();
+      </script>
