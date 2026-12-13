@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-ae78b3c3e342c6f68fd09d5a9c74a485.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-d54a7e3926a0febf61abb4346bc03ce3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-ae78b3c3e342c6f68fd09d5a9c74a485.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-b758c87459b56f3bdff7ebbd4fdaf362.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-bdbe549d2d022d9041bc28ddae53292a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../site_libs/bootstrap/bootstrap-b758c87459b56f3bdff7ebbd4fdaf362.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -327,7 +327,6 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Politics, politics, politics:</strong> Someone once told me “If you want to play politics, but don’t want to be a politician, stay in science”. I am only starting my scientific journey, but I can already see the truth in that…</li>
 <li><strong>You will likely have to teach:</strong> It might not be in your contract, nobody might tell you before you start, but you will likely have to teach. Teaching duties get switched around a lot of the times, and often it doesn’t matter what is in your contract or not. Try to enjoy it, imho it is one of the most fun activities working at a university (but also one of the most time-consuming).</li>
 </ul>
-<p><a href="../../../blog/index.html" class="btn btn-outline-primary">← Back to posts</a></p>
 <div class="post-footer">
 <p>Thanks to Judith Schepers for some fruitful discussions on the topic. If you have any suggestions that you feel are missing, don’t hesitate to <a href="mailto:blog@reneskukies.de">write me a mail</a>. No AI has been used in the making of this post. Thumbnail CC-0.</p>
 </div>
@@ -873,6 +872,17 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<p class="back-to-posts"><a href="../../../blog/" class="btn btn-outline-primary">← Back to posts</a></p>
+<script>
+  (function () {
+    var btn = document.querySelector(".back-to-posts");
+    var main = document.querySelector("main.content");
+    if (!btn || !main) return;
+    var footer = main.querySelector(".post-footer");
+    if (footer) main.insertBefore(btn, footer);
+    else main.appendChild(btn);
+  })();
+</script>
 
 
 
