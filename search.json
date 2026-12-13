@@ -51,7 +51,7 @@
     "href": "AboutMe/index.html",
     "title": "This is Me!",
     "section": "",
-    "text": "(c) SimTech/Max Kovalenko\nHey,\nmy name is René Skukies. Currently, I am a PhD Student in the Computational Cognitive Science group. We are situated at the University of Stuttgart and part of the SimTech Institute. My CV (as of 01.2026) can be found here.\nI am interested in, and working on the development and validation of new neuroscientific methods, specifically for signal analysis of M/EEG recordings. The main focus of my PhD is to investigate the uses and further developments of the regression-ERP approach. I am additionally interested in (multimodal) perception, awareness and consciousness.\nLastly, if I’m not doing science I enjoy hiking, climbing, bee keeping and generally being out in nature. To get an idea of how that looks (and partly to make me look more human than just a wall of text) here are some pictures of me in the wild",
+    "text": "(c) SimTech/Max Kovalenko\nHey,\nmy name is René Skukies. In the past, I did my PhD in the Computational Cognitive Science group, situated at the University of Stuttgart as part of the SimTech Institute. My CV (as of 01.2026) can be found here.\nI am interested in, and working on the development and validation of new neuroscientific methods, specifically for signal analysis of M/EEG recordings. The main focus of my PhD was to investigate the uses and further developments of the regression-ERP approach. Next I will focus on real world mobile EEG experiments and how the urban environment influences brain processing. I am additionally interested in (multimodal) perception, awareness, and consciousness.\nLastly, if I’m not doing science I enjoy hiking, climbing, bee keeping and generally being out in nature. To get an idea of how that looks (and partly to make me look more human than just a wall of text) here are some pictures of me in the wild",
     "crumbs": [
       "About Me"
     ]
@@ -111,9 +111,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hey There!",
+    "title": "Home",
     "section": "",
-    "text": "Welcome to my Website! It is mainly thought of as a fun little project.\nIf you don’t know me, want to contact me or just feel like stalking me, head over to the About Me section.\nI’m also an active maintainer of the Unfold.jl toolbox family, so be sure to check it out.",
+    "text": "Welcome to my Website!\nIf you don’t know me, want to contact me or just feel like stalking me, head over to the About Me section.\nIn December 2026 I started a blog where I plan to occasionally write down my thoughts about science and life around academia.\nI’m also an active maintainer of the Unfold.jl toolbox family, so be sure to check it out.",
     "crumbs": [
       "Home"
     ]
