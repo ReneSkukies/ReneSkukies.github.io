@@ -9,6 +9,7 @@ listing:
   filter-ui: false
   feed:
     title: "the NeuroCookies Blog"
+    description: "Mental crumbs around science and life in academia."
 page-layout: full
 aliases:
   - /Blog/science/index.html
